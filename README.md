@@ -17,8 +17,6 @@
 [Atabook](https://jabbersonlypoison.atabook.org/)
 ✦
 [Strawpage](https://jabbersonlypoison.straw.page)
-✦
-[Alter's.github](https://github.com/latinwoe)
 
 <div align="center">
 
